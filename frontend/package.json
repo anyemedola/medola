@@ -1,24 +1,32 @@
 {
   "name": "medola-web",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Medola — AI Travel Assistant frontend (React + Vite), built from the Medola mockup",
-  "type": "module",
+  "description": "Medola — AI Travel Assistant frontend (Next.js + MUI/styled-components), built from the Medola mockup",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "dev": "next dev -p 5173",
+    "build": "next build",
+    "start": "next start -p 5173",
+    "lint": "next lint"
   },
   "dependencies": {
+    "@emotion/cache": "^11.13.1",
+    "@mui/icons-material": "^5.16.7",
+    "@mui/material": "^5.16.7",
+    "@mui/styled-engine-sc": "^6.4.9",
+    "axios": "^1.7.7",
+    "next": "^14.2.15",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.26.2"
+    "styled-components": "^6.1.13"
   },
   "devDependencies": {
+    "@types/node": "^20.0.0",
     "@types/react": "^18.3.5",
     "@types/react-dom": "^18.3.0",
-    "@vitejs/plugin-react": "^4.3.1",
-    "typescript": "^5.5.4",
-    "vite": "^5.4.6"
+    "typescript": "^5.5.4"
+  },
+  "overrides": {
+    "@mui/styled-engine": "npm:@mui/styled-engine-sc@^6.4.9"
   }
 }
